@@ -27,11 +27,8 @@ function renderCoursesInTable(series) {
 //c.name.match(nameKey));
 //}
 function getMediaSeasons(series) {
-    //let mediaSeasons: number = 0;
-    //series.forEach((serie) => mediaSeasons = (mediaSeasons + serie.seasons)/series.length);
     var totalSeasons = 0;
     series.forEach(function (serie) { return totalSeasons = (totalSeasons + serie.seasons); });
-    //totalSeasons = series.reduce((sum, serie) => sum + serie.seasons, 0);
     return totalSeasons / series.length;
 }
 //function clearCoursesInTable() {
